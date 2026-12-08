@@ -20,16 +20,9 @@
 
 ## `> whoami`
 
-```python
-najam = {
-    "studying":   "BS Computer Science @ GCUF (RISE College Lahore), 2024–2028",
-    "experience": "Machine Learning Engineering Intern @ FlyRank (US, remote), Jul–Oct 2026",
-    "builds":     ["LLM agents", "RAG pipelines", "n8n automations"],
-    "principle":  "An answer you can't verify isn't finished.",
-    "based_in":   "Lahore, Pakistan 🇵🇰",
-    "status":     "Open to AI / ML / agentic AI internships",
-}
-```
+<div align="center">
+  <img src="./assets/whoami.svg" width="100%" alt="whoami: BS Computer Science @ GCUF (RISE College Lahore) 2024–2028 · ML Engineering Intern @ FlyRank (US, remote) Jul–Oct 2026 · builds LLM agents, RAG pipelines, n8n automations · based in Lahore, Pakistan · open to AI/ML internships"/>
+</div>
 
 ---
 
